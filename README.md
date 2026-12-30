@@ -48,4 +48,4 @@ Site desenvolvido por **Yuri Santos Brito**.
 
 ## Licença
 
-Este projeto está sob a licença MIT. Veja o texto completo no arquivo [LICENCE](LICENCE).
+Este projeto está sob a licença MIT. Veja o texto completo no arquivo [LICENCE](LICENCE.md).
